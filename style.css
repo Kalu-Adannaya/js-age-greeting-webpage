@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f1ea;
+  text-align: center;
+  padding: 40px 16px;
+}
+
+h1 {
+  color: #222;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  font-size: 18px;
+}
+
+input {
+  padding: 10px 14px;
+  margin: 8px 0 16px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  background: #1a8917;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 18px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #146c12;
+}
+
+#message {
+  margin-top: 24px;
+  font-size: 20px;
+  line-height: 1.6;
+  white-space: pre-line; /* makes the \n line breaks show up */
+}
